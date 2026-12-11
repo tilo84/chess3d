@@ -1,0 +1,18 @@
+[package]
+name = "chess3d"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chess = "3.2.0"
+clap = { version = "4.6.10", features = ["derive"] }
+font8x8 = "0.3.1"
+gl = "0.14.0"
+glow = "0.18.0"
+gltf = "1.4.1"
+glutin = "0.32.3"
+image = "0.25.10"
+rand = "0.10.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+winit = "0.30.13"
